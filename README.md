@@ -1,4 +1,4 @@
-# Gamble Shire
+# Goldtooth Hollow
 
 A first-person fantasy tavern in the browser. Walk up to a table, wager virtual gold, and visit the bank.
 
