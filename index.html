@@ -98,7 +98,7 @@ body:has(#tavern:not([hidden])) .foot{max-width:none;margin:2px 3px 0;padding:0;
 #nameloc-loading h1 span{display:inline-block;padding:0 .04em .08em;background:linear-gradient(180deg,#fff3c4 8%,#f3cf7a 38%,#b87a2c 58%,#f0c869 74%,#8f5a1e 96%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .loading-stack{display:grid;width:min(440px,100%);margin:0 auto}
 .loading-stack>*{grid-area:1/1}
-.loading-run{align-self:center}
+.loading-run{position:relative;align-self:center}
 .loading-status{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px;font-size:16px;line-height:1.3;text-align:left;color:#f6e1b8}
 #loading-percent{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 #loading-progress{appearance:none;-webkit-appearance:none;display:block;width:100%;height:12px;border:1px solid #ca9553;border-radius:4px;overflow:hidden;background:#170c07}
@@ -106,12 +106,13 @@ body:has(#tavern:not([hidden])) .foot{max-width:none;margin:2px 3px 0;padding:0;
 #loading-progress::-webkit-progress-value{background:linear-gradient(180deg,#f4d98d,#b57c38);transition:width .13s ease}
 #loading-progress::-moz-progress-bar{background:linear-gradient(180deg,#f4d98d,#b57c38)}
 #loading-detail{margin:10px 0 0;min-height:20px;font-size:14px;line-height:20px;font-variant-numeric:tabular-nums;color:#d3b389}
-#loading-retry{margin-top:14px}
+#loading-retry{position:absolute;top:calc(100% + 10px);left:50%;translate:-50% 0;white-space:nowrap}
 #loading-retry[hidden]{display:none}
-#loading-enter{align-self:center;justify-self:center;visibility:hidden;padding:15px 34px;font-size:20px}
+#loading-enter{align-self:center;justify-self:center;visibility:hidden;padding:15px clamp(18px,8vw,34px);font-size:20px;white-space:nowrap}
 #nameloc-loading.ready #loading-enter{visibility:visible}
 #nameloc-loading.ready .loading-run{visibility:hidden}
 body:has(#nameloc-loading:not(.done)){overflow:hidden}
+@media(max-width:380px){#loading-detail{min-height:40px}}
 @media(prefers-reduced-motion:reduce){#nameloc-loading,#loading-progress::-webkit-progress-value{transition:none}}
 </style>
 </head>
