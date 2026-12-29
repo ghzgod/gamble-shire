@@ -1,6 +1,6 @@
 # Goldtooth Hollow
 
-A first-person fantasy tavern in the browser. Walk up to a table, wager virtual gold, and visit the bank. Clone from another source need to do a complete rewrite of this. 
+A first-person fantasy tavern in the browser. Walk up to a table, wager virtual gold, and visit the bank. Cloned from another source need to do a complete rewrite of this. 
 
 Play: https://ghzgod.github.io/gamble-shire/
 
